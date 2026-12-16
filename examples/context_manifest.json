@@ -1,0 +1,35 @@
+{
+  "dataset_name": "enterprise_revenue_raw",
+  "owner": "",
+  "columns": {
+    "order_id": {
+      "description": "Unique sales order identifier"
+    },
+    "order_date": {
+      "description": "Order booking date"
+    }
+  },
+  "metrics": [
+    {
+      "name": "ARR",
+      "aliases": ["annual_recurring_revenue"],
+      "formula": "SUM(gross_amount) * 12",
+      "source_columns": ["gross_amount"],
+      "grain": "monthly",
+      "unit": "USD",
+      "owner": "RevOps",
+      "domain": "sales",
+      "filters": "c_seg_01 = 'ENT'"
+    },
+    {
+      "name": "annual_recurring_revenue",
+      "formula": "SUM(net_amount) * 12",
+      "source_columns": ["net_amount"],
+      "grain": "quarterly",
+      "unit": "USD",
+      "owner": "",
+      "domain": "finance",
+      "filters": "status = 'closed_won'"
+    }
+  ]
+}

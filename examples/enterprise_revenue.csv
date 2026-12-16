@@ -1,0 +1,6 @@
+order_id,c_seg_01,order_date,gross_amount,customer_email,region
+ORD-1001,ENT,2026-01-15,"$12,500.00",alice@acme.io,NA
+ORD-1002,SMB,01/22/2026,4800.50,bob@northstar.co,EMEA
+ORD-1002,SMB,01/22/2026,4800.50,bob@northstar.co,EMEA
+ORD-1004,N/A,2026-02-03,TBD,carol@globex.com,
+ORD-1005,ENT,2026-02-11,9300.00,dave@initech.org,APAC

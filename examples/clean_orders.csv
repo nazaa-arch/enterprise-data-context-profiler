@@ -1,0 +1,5 @@
+order_id,customer_segment,order_date,net_revenue_usd,region_code
+ORD-9001,Enterprise,2026-03-01,14200.00,US-EAST
+ORD-9002,MidMarket,2026-03-02,6400.00,EU-WEST
+ORD-9003,Enterprise,2026-03-03,21850.50,APAC-SG
+ORD-9004,MidMarket,2026-03-04,5120.00,US-WEST

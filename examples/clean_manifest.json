@@ -1,0 +1,33 @@
+{
+  "dataset_name": "governed_orders_gold",
+  "owner": "data-platform@company.internal",
+  "columns": {
+    "order_id": {
+      "description": "Primary order identifier"
+    },
+    "customer_segment": {
+      "description": "Standardized B2B account tier"
+    },
+    "order_date": {
+      "description": "ISO-8601 booking date in UTC"
+    },
+    "net_revenue_usd": {
+      "description": "Net recognized revenue in USD"
+    },
+    "region_code": {
+      "description": "Canonical ISO regional territory code"
+    }
+  },
+  "metrics": [
+    {
+      "name": "net_revenue",
+      "formula": "SUM(net_revenue_usd)",
+      "source_columns": ["net_revenue_usd"],
+      "grain": "daily",
+      "unit": "USD",
+      "owner": "finance-analytics@company.internal",
+      "domain": "finance",
+      "filters": "net_revenue_usd > 0"
+    }
+  ]
+}
