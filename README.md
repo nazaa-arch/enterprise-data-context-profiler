@@ -1,5 +1,7 @@
 # Enterprise Data-Quality & Context Readiness Profiler
 
+[![CI](https://github.com/nazaa-arch/enterprise-data-context-profiler/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/enterprise-data-context-profiler/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 A zero-dependency Python profiler and Next.js/TypeScript readiness dashboard that audits **enterprise dataset schemas**, **PII governance**, and **business metric alignment** before connecting data sources to **MCP (Model Context Protocol)** or **A2A (Agent-to-Agent)** workflows.
 
 ## Why This Exists
